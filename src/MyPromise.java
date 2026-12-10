@@ -37,7 +37,7 @@ public class MyPromise<T> {
             throw new IllegalStateException("promise уже завершён!");
         }
     }
-
+// пример исполнения для promise
     public static void main(String[] args) throws Exception {
         MyPromise<String> promise = new MyPromise<>();
         MyFuture<String> future = promise.toFuture();

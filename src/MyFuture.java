@@ -136,7 +136,7 @@ public class MyFuture<T> {
     public synchronized boolean isDone() {
         return isDone;
     }
-
+// пример исполнения для future
     public static void main(String[] args) throws Exception {
         MyFuture<String> future = MyFuture.submit(() -> {
             Thread.sleep(1000);
